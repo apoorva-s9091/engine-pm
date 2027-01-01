@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+CMaps/
+artifacts/*
+!artifacts/lstm.keras
+!artifacts/preprocess.joblib
+.env

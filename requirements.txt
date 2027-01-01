@@ -1,0 +1,11 @@
+numpy<2.6
+pandas
+scikit-learn
+matplotlib
+joblib
+tensorflow
+fastapi
+uvicorn
+streamlit
+altair
+requests
