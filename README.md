@@ -44,6 +44,9 @@ python -m uvicorn api.main:app
 python -m streamlit run app/dashboard.py
 ```
 
+## Live training visualization
+![Network during training](images/network.png)
+
 ## Limitations
 
 - Only the FD001 subset of simulated data is covered.
